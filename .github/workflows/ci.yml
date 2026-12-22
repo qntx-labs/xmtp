@@ -20,7 +20,7 @@ env:
 
 jobs:
   ci:
-    uses: qntx/workflows/.github/workflows/ci-rust.yml@v2
+    uses: qntx/workflows/.github/workflows/ci-rust.yml@v3
     permissions:
       contents: read
     with:
