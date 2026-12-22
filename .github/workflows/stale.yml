@@ -11,7 +11,7 @@ permissions:
 
 jobs:
   stale:
-    uses: qntx/workflows/.github/workflows/ops-stale.yml@v2
+    uses: qntx/workflows/.github/workflows/ops-stale.yml@v3
     permissions:
       issues: write
       pull-requests: write
