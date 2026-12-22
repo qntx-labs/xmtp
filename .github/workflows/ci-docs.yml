@@ -13,6 +13,6 @@ permissions:
 
 jobs:
   docs:
-    uses: qntx/workflows/.github/workflows/ci-docs.yml@v2
+    uses: qntx/workflows/.github/workflows/ci-docs.yml@v3
     permissions:
       contents: read
